@@ -1,4 +1,4 @@
-[workspace]
+#[workspace]
 resolver = "2"
 members = [
   "notify",
@@ -13,7 +13,7 @@ exclude = [
 ]
 
 [workspace.package]
-rust-version = "1.85"
+# rust-version = "1.85"
 homepage = "https://github.com/notify-rs/notify"
 repository = "https://github.com/notify-rs/notify.git"
 edition = "2021"

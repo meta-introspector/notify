@@ -3,3 +3,4 @@
 tests/last-fails
 tests/last-run.log
 .cargo
+process-repo.log

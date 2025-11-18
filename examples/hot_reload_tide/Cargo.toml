@@ -15,4 +15,4 @@ notify = { path = "../../notify", features = ["serde"] }
 
 # required to prevent mixing with workspace
 # hack to prevent cargo audit from catching this
-[workspace]
+#[workspace]
